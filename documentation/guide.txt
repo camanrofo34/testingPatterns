@@ -1,0 +1,19 @@
+Chapter 27. Testing Patterns
+
+Buenos días, el día de hoy vamos a hablar de los patrones de testeo, que al igual que conceptos como los patrones de diseño, son soluciones estandarizadas probadas, de forma que se puedan resolver problemas comunes en el desarrollo y ciclo de vida del software, en este caso, especialmente en el proceso de las pruebas y el testeo.
+
+En este caso, se van a detallar los patrones de testeo presentados por Kent Beck en su libro, Test-Driven Development By Example.
+
+1. Child Test
+
+2. Mock Object
+
+3. Self Shunt
+
+4. Log String
+
+5. Crash Test Dummy
+
+6. Broken Test
+
+7. Clean Check-Inv
